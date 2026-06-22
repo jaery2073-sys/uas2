@@ -4,7 +4,9 @@ import Login from "./pages/login";
 import Dashboard from "./pages/dashboard";
 import Home from "./pages/home";
 import Profil from "./pages/profil";
+import KaryawanCreate from "./pages/karyawancreate";
 import Pengguna from "./pages/pengguna";
+import Karyawan from "./pages/karyawan";
 import PenggunaCreate from "./pages/penggunacreate";
 import PenggunaUpdate from "./pages/penggunaupdate";
 import Perangkat from "./pages/perangkat";
@@ -18,7 +20,9 @@ const App = () => {
         <Route path="/" element={<Login />} />
         <Route path="/dashboard" element={<Dashboard />}>
           <Route index element={<Home />} />
+          <Route path="karyawan" element={<Karyawan />} />
           <Route path="pengguna" element={<Pengguna />} />
+            <Route path="karyawan/tambah" element={<KaryawanCreate />} />
           <Route path="pengguna/tambah" element={<PenggunaCreate />} />
           <Route path="pengguna/update/:id" element={<PenggunaUpdate />} />
           <Route path="perangkat" element={<Perangkat />} />

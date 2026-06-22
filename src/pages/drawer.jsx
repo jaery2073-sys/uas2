@@ -73,7 +73,7 @@ const MyDrawer = ({ namadrawer, logodrawer }) => {
                                         </Link>
                                         <Link
                                             as={RouterLink}
-                                            to="profil"
+                                            to="karyawan"
                                             onClick={() => setOpen(false)}
                                             bgColor="blue.100"
                                             color="blackAlpha.800"
@@ -82,6 +82,20 @@ const MyDrawer = ({ namadrawer, logodrawer }) => {
                                             borderRadius="10px"
                                             fontWeight="bold"
                                         >
+                                                                        <Text>Menu Karyawan</Text>
+                                            </Link>
+
+                                            <Link
+                                            as={RouterLink}
+                                            to="profil"
+                                            onClick={() => setOpen(false)}
+                                            bgColor="blue.100"
+                                            color="blackAlpha.800"
+                                            padding="10px"
+                                            _hover={{ backgroundColor: "blue.400", color: "white" }}
+                                            borderRadius="10px"
+                                            fontWeight="bold"
+                                            >
                                             <Text>Menu Profil</Text>
                                         </Link>
                                     </Box>
