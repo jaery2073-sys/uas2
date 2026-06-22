@@ -9,7 +9,7 @@ const Pengguna = () => {
     const [user, setUser] = useState([]);
 
     const selectPengguna = async () => {
-        const url = "http://localhost/inventarisweb/penggunaread.php";
+        const url = "http://localhost/api/penggunaread.php";
         try {
             const res = await axios.get(url);
             setUser(res.data["DATA"]);

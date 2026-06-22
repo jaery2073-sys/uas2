@@ -15,7 +15,7 @@ const PenggunaUpdate = () => {
     const { id } = useParams();
     
     const selectSatuPengguna = async () => {
-        const url = `http://localhost/inventarisweb/satupenggunaread.php?id=${id}`;
+        const url = `http://localhost/api/satupenggunaread.php?id=${id}`;
 
         try {
             const res = await axios.get(url);
